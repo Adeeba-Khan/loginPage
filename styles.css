@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: url(image.jpg);
+}
+.container{
+    display: block;
+    border:2px transparent;
+    border-radius: 10px;
+    background: linear-gradient(to right, orange, darkorange);
+    width: 50%;
+    height: 50%;
+    padding: 20px;
+    text-align: center;
+
+}
+.Login{
+    margin-bottom: 10px;
+}
+.form-details{
+    display: inline-block;
+    width: 100%;
+    
+        position: relative;
+        /* align-items: center; */
+
+
+}
+.form-details input{
+    width: 100%;
+    align-items: center;
+    height: 40px;
+    padding: 3px;
+    margin: 4px;
+    border-radius: 8px;
+    border-color: transparent;
+    box-shadow: 13px;
+}
+
+.form-details i{
+    position: absolute;
+    top:15px;
+    right: 10px;
+}
+.form-details input:hover {
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+
+}
+.remember{
+    display: flex;
+    padding-top:10px;
+    justify-content: space-between;
+    
+}
+.remember label{
+    
+    font-size: 16px;
+    color: #fff;
+    align-items: left;
+
+}
+.remember a{
+    color: #fff;
+    font-size: 16px;
+    text-decoration: none;
+    right: 10px;
+    justify-content: right;
+}
+.remember a:hover{
+    text-decoration: underline;
+    
+}
+
+.btn button
+{
+    width: 100%;
+    background-color: #fff;
+    height: 28px;
+    margin: 10px 0px 10px 0px;
+    border-radius: 20px;
+    border: none;
+    font-weight: 40px;
+    cursor: pointer;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+
+}
+.reg-link
+{
+    color: #fff;
+}
+.reg-link a{
+    color: #fff;
+}
+.reg-link a:hover{
+ font-size: 18px;
+}
